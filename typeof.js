@@ -5,7 +5,31 @@
 //-----------------------------------------------------------------------------------------------
 //--------------------------------- 119. Using typeof
 Object.defineProperty(exports, "__esModule", { value: true });
-const userName = 'John';
-// let userName = 'John';
-console.log(typeof userName);
+// const userName = 'John';
+// // let userName = 'John';
+// console.log(typeof userName);
+// // type UserName = string;
+// type UserName = typeof userName;
+//-----------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------
+//--------------------------------- 120. typeof & A More Useful Example
+//---1
+// const settings = {
+//   difficulty: 'easy',
+//   minLevel: 10,
+//   didStart: false,
+//   player: ['John', 'jack'],
+// };
+// type Setting = typeof settings;
+//---2
+const settings = {
+    difficulty: 'easy',
+    minLevel: 10,
+    didStart: false,
+    player: ['John', 'jack'],
+};
+function loadData(setting) { }
+loadData(settings);
 //# sourceMappingURL=typeof.js.map
