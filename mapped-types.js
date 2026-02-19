@@ -15,6 +15,7 @@ let mathOperations = {
 };
 let mathResults = {
     add: mathOperations.add(1, 2),
-    subtract: mathOperations.subtract(1, 2),
+    // subtract: mathOperations.subtract(1, 2), // ? optional
 };
+mathResults.add = 10; //ERROR Cannot assign to 'add' because it is a read-only property.
 //# sourceMappingURL=mapped-types.js.map
