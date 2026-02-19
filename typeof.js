@@ -24,12 +24,12 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // };
 // type Setting = typeof settings;
 //---2
-const settings = {
-    difficulty: 'easy',
-    minLevel: 10,
-    didStart: false,
-    player: ['John', 'jack'],
-};
-function loadData(setting) { }
-loadData(settings);
+// const settings = {
+//   difficulty: 'easy',
+//   minLevel: 10,
+//   didStart: false,
+//   player: ['John', 'jack'],
+// };
+// function loadData(setting: typeof settings) {}
+// loadData(settings);
 //# sourceMappingURL=typeof.js.map

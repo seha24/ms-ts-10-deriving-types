@@ -29,13 +29,13 @@
 // type Setting = typeof settings;
 
 //---2
-const settings = {
-  difficulty: 'easy',
-  minLevel: 10,
-  didStart: false,
-  player: ['John', 'jack'],
-};
+// const settings = {
+//   difficulty: 'easy',
+//   minLevel: 10,
+//   didStart: false,
+//   player: ['John', 'jack'],
+// };
 
-function loadData(setting: typeof settings) {}
+// function loadData(setting: typeof settings) {}
 
-loadData(settings);
+// loadData(settings);
